@@ -223,4 +223,5 @@ __marimo__/
 .streamlit/secrets.toml
 
 # Docker
-.yaml
+*.yaml
+*.yml
