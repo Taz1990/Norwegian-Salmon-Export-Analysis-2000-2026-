@@ -8,13 +8,13 @@ Analyze 26 years of Norwegian fresh and frozen farmed salmon export data to iden
 
 **This project answers four questions:**
 
-    *1. Market development:* how have export volume, price, and value changed since 2000?
+- *1. Market development:* how have export volume, price, and value changed since 2000?
 
-    *2. Price stability:* how volatile are weekly export prices, and has that changed over time?
+- *2. Price stability:* how volatile are weekly export prices, and has that changed over time?
 
-    *3. Fresh vs frozen:* how do the two products differ in size, price, and price behaviour?
+- *3. Fresh vs frozen:* how do the two products differ in size, price, and price behaviour?
 
-    *4. Seasonality:* are there recurring good and bad times of the year for prices and volumes?
+- *4. Seasonality:* are there recurring good and bad times of the year for prices and volumes?
 
 **Data:** Weekly export weight and price per kg for fresh and frozen farmed salmon, 2000 to 2026
 
@@ -75,29 +75,29 @@ averaged across years
 - 2026 is a partial year (48 weeks). It is shown where labelled and excluded from long-term growth comparisons.
 - Prices are nominal NOK, not adjusted for inflation.
 
-## 3. Repository structure:
+## 3. Repository structure:  
 
-Norwegian-Salmon-Export-Analysis-2000-2026/
-├── data/
-│ ├── raw/
-| └── salmone export data.xlsx # original SSB download
-│ └── processed/
-│ └── salmon_export_clean.csv
-├── sql/
-│ ├── 01_create_table.sql
-│ ├── 02_quality_checks.sql
-│ ├── 03_market_overview.sql
-│ ├── 04_price_volatility.sql
-│ └── 05_seasonality.sql
-├── notebooks/
-│ └── 01_data_cleaning.ipynb
-| └── 02_eda_salmon.ipynb
-├── docs/
-│ └── data_quality_log.md
-| └── market_overview_log.md
-├── docker-compose.yaml # charts and dashboard screenshots used below
-├── requirements.txt
-└── README.md
+Norwegian-Salmon-Export-Analysis-2000-2026/    
+├── data/  
+│ ├── raw/  
+| └── salmone export data.xlsx # original SSB download  
+│ └── processed/  
+│ └── salmon_export_clean.csv  
+├── sql/  
+│ ├── 01_create_table.sql  
+│ ├── 02_quality_checks.sql   
+│ ├── 03_market_overview.sql  
+│ ├── 04_price_volatility.sql  
+│ └── 05_seasonality.sql  
+├── notebooks/  
+│ └── 01_data_cleaning.ipynb  
+| └── 02_eda_salmon.ipynb  
+├── docs/  
+│ └── data_quality_log.md  
+| └── market_overview_log.md  
+├── docker-compose.yaml # charts and dashboard screenshots used below  
+├── requirements.txt  
+└── README.md  
 
 ## 4. Method:
 
