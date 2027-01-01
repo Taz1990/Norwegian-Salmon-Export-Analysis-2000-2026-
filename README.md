@@ -45,7 +45,7 @@ The original SSB workbook is in wide format, with a pair of weight and price col
 
 - Export value fell in only 5 of 25 year-on-year changes (2001, 2002, 2011, 2020, 2024).
 
-- Prices rose in steps (around 2013, 2016, and 2022-2023) rather than gradually, with a series high of 92 and 58 NOK/kg in 2023.
+- Prices rose in steps (around 2013, 2016, and 2022-2023) rather than gradually, with a series high of 92.58 NOK/kg in 2023.
 - Weekly price variation within a year became much wider in recent years: the standard deviation of weekly fresh prices went from 0.70 NOK/kg (2002) to 17.20 NOK/kg (2024).
 
 - Fresh salmon dominates exports and its share of volume has risen over time, while frozen has shrunk to a few percent.
