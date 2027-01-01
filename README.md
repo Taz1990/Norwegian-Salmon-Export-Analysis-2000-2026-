@@ -2,6 +2,8 @@
 
 Analyze 26 years of Norwegian fresh and frozen farmed salmon export data to identify long-term trends in export volumes, price movements, price volatility and seasonality. Use SQL, Docker, Python and Power BI to evaluate export performance and generate data-driven insights to support commercial planning and decision-making.
 
+![alt text](image.png) ![alt text](image-1.png) ![alt text](image-2.png)
+
 ## 1. Project at a glance
 
 **Business question:** How has Norway's farmed-salmon export market evolved since 2000, how stable are export prices, how do fresh and frozen differ and when are prices seasonally strong or weak?
@@ -24,7 +26,7 @@ Analyze 26 years of Norwegian fresh and frozen farmed salmon export data to iden
 
 **Tools:** PostgreSQL 16 (Docker), SQL window functions and CTEs, Python (pandas, matplotlib, seaborn), Power BI
 
-**Deliverables:** 5 SQL scripts, an EDA notebook with 8 charts, a 3-page Power BI dashboard
+**Deliverables:** 5 SQL scripts, an EDA notebook with 5 charts, a 3-page Power BI dashboard
 
 The original SSB workbook is in wide format, with a pair of weight and price columns for each week.Using Python I reshaped it into the following analytical structure:
 
@@ -52,7 +54,6 @@ The original SSB workbook is in wide format, with a pair of weight and price col
 
 - Dashboard totals were reconciled against SQL (volume, value, and weighted price match exactly).
 
-![alt text](image.png) ![alt text](image-1.png) ![alt text](image-2.png)
 
 ## 3. Key definitions:
 
@@ -87,7 +88,7 @@ Norwegian-Salmon-Export-Analysis-2000-2026/
 │ ├── 01_create_table.sql  
 │ ├── 02_quality_checks.sql   
 │ ├── 03_market_overview.sql  
-│ ├── 04_price_volatility.sql  
+│ ├── 04_price_analysis.sql  
 │ └── 05_seasonality.sql  
 ├── notebooks/  
 │ └── 01_data_cleaning.ipynb  
