@@ -10,13 +10,13 @@ Analyze 26 years of Norwegian fresh and frozen farmed salmon export data to iden
 
 **This project answers four questions:**
 
-- *1. Market development:* how have export volume, price, and value changed since 2000?
+- *1. Market development:* How have export volume, price, and value changed since 2000?
 
-- *2. Price stability:* how volatile are weekly export prices, and has that changed over time?
+- *2. Price stability:* How volatile are weekly export prices, and has that changed over time?
 
-- *3. Fresh vs frozen:* how do the two products differ in size, price, and price behaviour?
+- *3. Fresh vs frozen:* How do the two products differ in size, price, and price behaviour?
 
-- *4. Seasonality:* are there recurring good and bad times of the year for prices and volumes?
+- *4. Seasonality:* Are there recurring good and bad times of the year for prices and volumes?
 
 **Data:** Weekly export weight and price per kg for fresh and frozen farmed salmon, 2000 to 2026
 
